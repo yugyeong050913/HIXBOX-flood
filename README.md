@@ -2,7 +2,7 @@
 
 [홍수 대피 시뮬레이션 실행](https://yugyeong050913.github.io/HIXBOX-flood/)
 
-GitHub Pages용 빌드는 `npm run build:pages`로 생성합니다. `outputs/github-school/site/`의 내용을 `gh-pages` 브랜치 루트에 배포합니다.
+GitHub Pages용 빌드는 `npm run build` 또는 `npm run build:pages`로 생성합니다. `dist/`의 내용을 `gh-pages` 브랜치 루트에 배포합니다.
 
 # SCHOOL WALK · 학교 내부 자유 탐색
 
