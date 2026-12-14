@@ -113,7 +113,8 @@ async function main(){
      }
    },
    onRestart:()=>location.reload(),
-   onHome:()=>location.assign(new URL('./',document.baseURI)),
+   // 메인으로 돌아가기 → 통합 플랫폼 시작 섹션
+   onHome:()=>location.assign(import.meta.env.VITE_HOME_URL||'https://yugyeong050913.github.io/HITBOX-Re-act/#start'),
  });
  // 1 s after the broadcast BubbleBot appears at the player's right-front and introduces itself.
  // WASD/E stay locked (mouse look only) until its voice ends; then controls, mission 1 and
