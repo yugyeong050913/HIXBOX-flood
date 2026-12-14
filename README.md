@@ -1,3 +1,9 @@
+# HIXBOX-flood
+
+[홍수 대피 시뮬레이션 실행](https://yugyeong050913.github.io/HIXBOX-flood/)
+
+GitHub Pages용 빌드는 `npm run build:pages`로 생성합니다. `outputs/github-school/site/`의 내용을 `gh-pages` 브랜치 루트에 배포합니다.
+
 # SCHOOL WALK · 학교 내부 자유 탐색
 
 현재 기본 화면은 사용자가 제공한 학교 GLB를 사용하는 **PC / Meta Quest 자유 탐색**입니다. WASD·마우스 이동, WebXR, 실제 모델 삼각형 기반 충돌, 원본 문짝 48개를 활용한 출입구 24곳의 좌우 미닫이 문 열기/닫기를 제공합니다. 재난·미션은 기본 탐색에서 실행하지 않습니다.
